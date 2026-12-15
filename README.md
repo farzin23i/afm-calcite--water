@@ -1,7 +1,7 @@
 # afm-calcite--water
 
 Code and tables for the paper *Fourier fingerprints for labelling atomic force microscopy images of the
-calcite–water interface with simulated hydration contrasts* (Irandoost *et al.*, submitted to Digital Discovery, [DOI]).
+calcite–water interface with simulated hydration contrasts* (Irandoost *et al.*, submitted to Digital Discovery).
 
 The workflow cuts in-liquid FM-AFM frames into 4 nm crops, keeps crops with a clean lattice (quality gate),
 registers each crop to the calcite surface lattice, reduces it to a nine-site Fourier fingerprint, removes
@@ -98,5 +98,4 @@ draw the figure from it. They read the registered crops and `simDesc_Crops_02.np
 
 ## Citation
 
-[Reference of the paper.] Code: [DOI-code]. Data: https://doi.org/10.5281/zenodo.25205323.
-
+Paper submitted to *Digital Discovery*. Data: https://doi.org/10.5281/zenodo.25205323.
