@@ -1,7 +1,7 @@
 # afm-calcite--water
 
 Code and tables for the paper *Fourier fingerprints for labelling atomic force microscopy images of the
-calcite–water interface with simulated hydration contrasts* (Irandoost *et al.*, [journal, year], [DOI]).
+calcite–water interface with simulated hydration contrasts* (Irandoost *et al.*, submitted to Digital Discovery, [DOI]).
 
 The workflow cuts in-liquid FM-AFM frames into 4 nm crops, keeps crops with a clean lattice (quality gate),
 registers each crop to the calcite surface lattice, reduces it to a nine-site Fourier fingerprint, removes
@@ -10,7 +10,10 @@ simulated hydration contrasts, and groups them into contrast families.
 
 ## Setup
 
-1. Python 3.12 with `numpy`, `pandas`, `scipy`, `scikit-image`, `matplotlib`, `joblib`, `tqdm` and `trimap`.
+1. Python 3.12. Install the dependencies, with the versions used for the paper, from the repository root:
+   ```bash
+   pip install -r requirements.txt
+   ```
 2. Download the data from Zenodo (https://doi.org/10.5281/zenodo.25205323) and unzip every archive into one folder, the data root.
 3. Set the data root in `datapath.py`:
    ```python
@@ -60,8 +63,7 @@ The fingerprints of the reference library are in `Dataframes/df_fp_sim_FP01.csv`
 twice). Each key lists the crop addresses, relative to the data root, and the statistics of each crop. The
 labelled crops and Fourier maps are in the Zenodo record under the same path.
 
-The labels were made on an earlier cropping of the data (`Train_slid23_ALL`). It differs from the published
-version only in the crop stride of dataset 3 (update on vprod01: strides of 64 pixels before resize-->1.25nm after resize), so the thresholds carry over. The reports reproduce the
+The labels were made on an earlier cropping of the data (`Train_slid23_ALL`). It differs from the published version only in the crop stride of dataset 3 (64 px before resampling, 1.25 nm after), so the thresholds carry over. The reports reproduce the
 numbers in the paper:
 
 ```python
