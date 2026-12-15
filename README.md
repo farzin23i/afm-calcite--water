@@ -17,9 +17,9 @@ simulated hydration contrasts, and groups them into contrast families.
    DATAPATH = '/path/to/data/'
    ```
    Every script and notebook imports it with `from datapath import DATAPATH`. All addresses stored in the
-   tables are relative to this folder.
+   Dataframes are relative to this folder.
 4. Run everything from the repository root. The heavy steps have SLURM scripts (`run-*.sh`, written for the
-   Aalto Triton cluster); on another machine, run the Python script they call directly.
+   Aalto Triton cluster); on another machine, you can run the Python script they call directly.
 
 ### Data root (Zenodo)
 
@@ -57,11 +57,11 @@ The fingerprints of the reference library are in `Dataframes/df_fp_sim_FP01.csv`
 
 `inspection/v-Train_slid23_ALL/` holds the manual labels behind the two gate thresholds: `gini_key.csv` and
 `gini_labels.csv` (236 crops, 24 shown twice) and `elong_key.csv` and `elong_labels.csv` (300 crops, 36 shown
-twice). Each key lists the crop addresses, relative to the data root, and the statistic of each crop. The
+twice). Each key lists the crop addresses, relative to the data root, and the statistics of each crop. The
 labelled crops and Fourier maps are in the Zenodo record under the same path.
 
 The labels were made on an earlier cropping of the data (`Train_slid23_ALL`). It differs from the published
-version only in the crop stride of dataset 3, so the thresholds carry over. The reports reproduce the
+version only in the crop stride of dataset 3 (update on vprod01: strides of 64 pixels before resize-->1.25nm after resize), so the thresholds carry over. The reports reproduce the
 numbers in the paper:
 
 ```python
